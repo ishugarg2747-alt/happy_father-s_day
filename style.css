@@ -1,0 +1,573 @@
+/* =================================================
+   GLOBAL
+================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+
+    --navy:#0D1B2A;
+    --navy2:#1B263B;
+
+    --gold:#D4AF37;
+
+    --cream:#F8F3E7;
+
+    --white:#FFFFFF;
+}
+
+body{
+
+    font-family:
+    "Segoe UI",
+    sans-serif;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--navy),
+        var(--navy2)
+    );
+
+    color:white;
+
+    overflow:hidden;
+}
+
+/* =================================================
+   PARTICLES
+================================================= */
+
+#particleContainer{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:-1;
+}
+
+.particle{
+
+    position:absolute;
+
+    width:6px;
+    height:6px;
+
+    border-radius:50%;
+
+    background:var(--gold);
+
+    opacity:.7;
+
+    animation:
+    particleFloat
+    linear infinite;
+}
+
+@keyframes particleFloat{
+
+    from{
+
+        transform:
+        translateY(100vh);
+
+        opacity:0;
+    }
+
+    20%{
+
+        opacity:.8;
+    }
+
+    100%{
+
+        transform:
+        translateY(-120vh);
+
+        opacity:0;
+    }
+}
+
+/* =================================================
+   SCREENS
+================================================= */
+
+.screen{
+
+    position:absolute;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    opacity:0;
+
+    transition:
+    opacity .8s ease;
+}
+
+.screen.active{
+
+    display:flex;
+
+    opacity:1;
+}
+
+/* =================================================
+   WELCOME
+================================================= */
+
+.welcomeCard{
+
+    width:min(750px,90%);
+
+    text-align:center;
+
+    padding:60px;
+
+    border-radius:30px;
+
+    background:
+    rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.25);
+}
+
+.welcomeCard h1{
+
+    color:var(--gold);
+
+    font-size:3rem;
+
+    margin-bottom:20px;
+}
+
+.welcomeCard p{
+
+    color:#ddd;
+
+    font-size:1.2rem;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+}
+
+/* =================================================
+   BUTTONS
+================================================= */
+
+button{
+
+    border:none;
+
+    cursor:pointer;
+
+    border-radius:50px;
+
+    padding:
+    14px 32px;
+
+    background:var(--gold);
+
+    color:var(--navy);
+
+    font-weight:700;
+
+    transition:.3s;
+}
+
+button:hover{
+
+    transform:
+    translateY(-3px)
+    scale(1.03);
+}
+
+/* =================================================
+   LETTER
+================================================= */
+
+.letterCard{
+
+    width:min(900px,92%);
+
+    height:75vh;
+
+    overflow-y:auto;
+
+    background:var(--cream);
+
+    color:#222;
+
+    border-radius:25px;
+
+    padding:50px;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.25);
+}
+
+.letterCard h2{
+
+    color:var(--navy);
+
+    margin-bottom:25px;
+}
+
+#typedText{
+
+    font-size:1.15rem;
+
+    line-height:2;
+
+    white-space:pre-line;
+}
+
+/* =================================================
+   NAV
+================================================= */
+
+.nav{
+
+    position:absolute;
+
+    bottom:35px;
+}
+
+/* =================================================
+   BALLOON SCREEN
+================================================= */
+
+.balloonHeading{
+
+    position:absolute;
+
+    top:40px;
+
+    text-align:center;
+}
+
+.balloonHeading h2{
+
+    color:var(--gold);
+
+    font-size:2.3rem;
+
+    margin-bottom:10px;
+}
+
+.balloonHeading p{
+
+    color:#ddd;
+}
+
+/* =================================================
+   BALLOON AREA
+================================================= */
+
+#balloonContainer{
+
+    position:absolute;
+
+    inset:0;
+}
+
+/* =================================================
+   BALLOON
+================================================= */
+
+.balloon{
+
+    position:absolute;
+
+    width:90px;
+
+    height:115px;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    animation:
+    riseUp 2.8s ease forwards;
+
+    box-shadow:
+    inset -10px -10px 15px rgba(0,0,0,.15),
+    0 10px 20px rgba(0,0,0,.2);
+}
+
+.balloon::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:2px;
+
+    height:90px;
+
+    background:white;
+
+    top:110px;
+
+    left:50%;
+}
+
+/* =================================================
+   BALLOON ENTRY
+================================================= */
+
+@keyframes riseUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(250px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+    }
+}
+
+/* =================================================
+   OPENED STAR
+================================================= */
+
+.openedMarker{
+
+    position:absolute;
+
+    font-size:42px;
+
+    animation:
+    starPop .5s ease;
+}
+
+@keyframes starPop{
+
+    from{
+
+        transform:
+        scale(.3);
+
+        opacity:0;
+    }
+
+    to{
+
+        transform:
+        scale(1);
+
+        opacity:1;
+    }
+}
+
+/* =================================================
+   MODAL
+================================================= */
+
+.memoryModal{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    rgba(0,0,0,.75);
+
+    z-index:999;
+}
+
+.memoryCard{
+
+    width:min(500px,92%);
+
+    background:white;
+
+    color:#222;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:center;
+}
+
+.memoryCard img{
+
+    width:100%;
+
+    height:300px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    margin-bottom:15px;
+}
+
+.memoryCard h3{
+
+    line-height:1.8;
+
+    margin-bottom:15px;
+}
+
+/* =================================================
+   COMPLETION
+================================================= */
+
+#completionSection{
+
+    display:none;
+
+    position:absolute;
+
+    bottom:60px;
+
+    text-align:center;
+}
+
+#completionSection h2{
+
+    color:var(--gold);
+
+    margin-bottom:20px;
+}
+
+/* =================================================
+   VIDEO
+================================================= */
+
+.videoContainer{
+
+    width:min(1000px,95%);
+
+    text-align:center;
+}
+
+.videoContainer h2{
+
+    color:var(--gold);
+
+    margin-bottom:20px;
+}
+
+video{
+
+    width:100%;
+
+    max-height:75vh;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.25);
+}
+
+/* =================================================
+   CINEMATIC END
+================================================= */
+
+.finalCard{
+
+    text-align:center;
+
+    max-width:900px;
+
+    padding:50px;
+}
+
+.finalCard h1{
+
+    color:var(--gold);
+
+    font-size:4rem;
+
+    margin-bottom:30px;
+}
+
+.finalCard p{
+
+    line-height:2.2;
+
+    font-size:1.3rem;
+
+    margin-bottom:35px;
+}
+
+.finalCard h2{
+
+    color:var(--gold);
+}
+
+/* =================================================
+   MOBILE
+================================================= */
+
+@media(max-width:768px){
+
+    .welcomeCard h1{
+
+        font-size:2rem;
+    }
+
+    .letterCard{
+
+        padding:25px;
+    }
+
+    #typedText{
+
+        font-size:1rem;
+    }
+
+    .finalCard h1{
+
+        font-size:2.3rem;
+    }
+
+    .finalCard p{
+
+        font-size:1rem;
+    }
+
+    .balloon{
+
+        width:75px;
+        height:95px;
+    }
+
+}

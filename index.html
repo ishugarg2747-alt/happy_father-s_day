@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Happy Father's Day Dad ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ==========================================
+BACKGROUND MUSIC
+Replace with your song
+========================================== -->
+
+<audio id="bgMusic" loop>
+    <source src="Chookar Mere Mann Ko Kiya Tune Kya Ishara(KoshalWorld.Com)_ringtone_(Fringster.com).mp3" type="audio/mpeg">
+</audio>
+
+<!-- ==========================================
+BALLOON POP SOUND
+========================================== -->
+
+<audio id="popSound">
+    <source src="professionalsfx-balloon-pop-sound-effect-504628.mp3" type="audio/mpeg">
+</audio>
+
+<!-- ==========================================
+DECORATION LAYER
+Particles created via JS
+========================================== -->
+
+<div id="particleContainer"></div>
+
+<!-- ==========================================
+SCREEN 1
+WELCOME
+========================================== -->
+
+<section
+class="screen active"
+id="startScreen">
+
+    <div class="welcomeCard">
+
+        <h1>
+            Happy Father's Day Dad ❤️
+        </h1>
+
+        <p>
+            A small gift made with
+            memories, gratitude and love.
+        </p>
+
+        <button id="startBtn">
+
+            Open Your Gift 🎁
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+SCREEN 2
+LETTER
+========================================== -->
+
+<section
+class="screen"
+id="letterScreen">
+
+    <div class="letterCard">
+
+        <h2>
+            Dear Dad ❤️
+        </h2>
+
+        <p id="typedText"></p>
+
+    </div>
+
+    <div class="nav">
+
+        <button id="openScrapbookBtn">
+            Open Scrapbook 📖
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+SCREEN 4
+BALLOON MEMORY GARDEN
+========================================== -->
+
+<section
+class="screen"
+id="balloonScreen">
+
+    <div class="balloonHeading">
+
+        <h2>
+
+            One More Surprise ❤️
+
+        </h2>
+
+        <p>
+
+            Tap every balloon
+            to unlock a memory.
+
+        </p>
+
+    </div>
+
+    <!-- Balloons generated via JS -->
+
+    <div id="balloonContainer"></div>
+
+    <!-- Completion Area -->
+
+    <div id="completionSection">
+
+        <h2>
+
+            ❤️ All Memories Unlocked ❤️
+
+        </h2>
+
+        <button id="toVideoBtn">
+
+            Watch Final Surprise 🎥
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+MEMORY POPUP
+========================================== -->
+
+<div
+class="memoryModal"
+id="memoryModal">
+
+    <div class="memoryCard">
+
+        <!-- Replace Images Later -->
+
+        <img
+        id="memoryImage"
+        src="placeholder.jpg"
+        alt="Memory">
+
+        <h3 id="memoryMessage">
+
+            Memory Message
+
+        </h3>
+
+        <button
+        id="closeModal">
+
+            Close
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ==========================================
+SCREEN 5
+VIDEO FINALE
+========================================== -->
+
+<section
+class="screen"
+id="videoScreen">
+
+    <div class="videoContainer">
+
+        <h2>
+
+            A Final Message ❤️
+
+        </h2>
+
+        <!-- Replace Video -->
+
+        <video
+        id="mainVideo"
+        controls>
+
+            <source
+            src="v1.mp4"
+            type="video/mp4">
+
+        </video>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+SCREEN 6
+CINEMATIC ENDING
+========================================== -->
+
+<section
+class="screen"
+id="finalScreen">
+
+    <div class="finalCard">
+
+        <h1>
+
+            ❤️ I LOVE YOU PAPA .....so so so much😘
+
+        </h1>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

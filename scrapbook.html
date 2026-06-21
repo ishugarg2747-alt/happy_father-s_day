@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Our Memories ❤️</title>
+
+<link rel="stylesheet"
+      href="scrapbook.css">
+
+</head>
+
+<body>
+
+<!-- ==========================================
+PAGE FLIP SOUND
+Replace with your own file
+========================================== -->
+
+<audio id="pageSound">
+
+    <source
+    src="pageflip.mp3"
+    type="audio/mpeg">
+
+</audio>
+
+<!-- ==========================================
+BACKGROUND GLOW
+========================================== -->
+
+<div class="bgGlow"></div>
+
+<!-- ==========================================
+TITLE
+========================================== -->
+
+<div class="topTitle">
+
+    <h1>
+        Our Memories ❤️
+    </h1>
+
+    <p>
+        Every page tells a story...
+    </p>
+
+</div>
+
+<!-- ==========================================
+3D BOOK
+========================================== -->
+
+<div class="scene">
+
+    <div
+    class="book closed"
+    id="book">
+
+        <!-- ==========================
+             COVER
+        ========================== -->
+
+        <div
+        class="cover"
+        onclick="openBook()">
+
+            <h1>📖</h1>
+
+            <h2>
+
+                Father's Day
+
+            </h2>
+
+            <p>
+
+                Click To Open
+
+            </p>
+
+        </div>
+
+        <!-- ==========================
+             PAGE 1
+        ========================== -->
+
+        <div class="paper">
+
+            <div class="page front">
+
+                <img
+                src="pic1.jpeg"
+                alt="Memory 1">
+
+            </div>
+
+            <div class="page back">
+
+                <img
+                src="pic2.jpeg"
+                alt="Memory 2">
+
+            </div>
+
+        </div>
+
+        <!-- ==========================
+             PAGE 2
+        ========================== -->
+
+        <div class="paper">
+
+            <div class="page front">
+
+                <img
+                src="pic3.jpeg"
+                alt="Memory 3">
+
+            </div>
+
+            <div class="page back">
+
+                <img
+                src="pic4.png"
+                alt="Memory 4">
+
+            </div>
+
+        </div>
+
+        <!-- ==========================
+             PAGE 3
+        ========================== -->
+
+        <div class="paper">
+
+            <div class="page front">
+
+                <img
+                src="pic5.jpg"
+                alt="Memory 5">
+
+            </div>
+
+            <div class="page back">
+
+                <img
+                src="pic6.png"
+                alt="Memory 6">
+
+            </div>
+
+        </div>
+
+        <!-- ==========================
+             PAGE 4
+        ========================== -->
+
+        <div class="paper">
+
+            <div class="page front">
+
+                <img
+                src="pic7.png"
+                alt="Memory 7">
+
+            </div>
+
+            <div class="page back">
+
+                <img
+                src="pic8.jpeg"
+                alt="Memory 8">
+
+            </div>
+
+        </div>
+
+        <!-- ==========================
+             PAGE 5
+        ========================== -->
+
+        <div class="paper">
+
+            <div class="page front">
+
+                <img
+                src="pic9.png"
+                alt="Memory 9">
+
+            </div>
+
+            <div class="page back">
+
+                <img
+                src="pic10.jpeg"
+                alt="Memory 10">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ==========================================
+CONTROLS
+========================================== -->
+
+<div class="controls">
+
+    <button
+    onclick="prevPage()">
+
+        ⬅ Previous
+
+    </button>
+
+    <button
+    onclick="nextPage()">
+
+        Next ➡
+
+    </button>
+
+</div>
+
+<!-- ==========================================
+ENDING SCREEN
+Appears only after last page
+========================================== -->
+
+<div id="memoryEnding">
+
+    <div class="endingCard">
+
+        <h2>
+
+            ❤️ Every memory with you
+            is priceless ❤️
+
+        </h2>
+
+        <p>
+
+            Thank you for every smile,
+            every lesson,
+            every sacrifice,
+            and every moment.
+
+        </p>
+
+        <p>
+
+            One final surprise
+            is waiting for you...
+
+        </p>
+
+        <button id="unlockBtn">
+
+            Unlock Balloon Memories 🎈
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="scrapbook.js"></script>
+
+</body>
+</html>
